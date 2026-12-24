@@ -4,6 +4,13 @@
 
 This Deep Learning project classifies garbage images into 12 classes with PyTorch. The notebook compares NN, CNN, and MobileNetV2 and fine-tunes MobileNetV2. The [dataset is available on Kaggle](https://www.kaggle.com/datasets/mostafaabla/garbage-classification). Review the source license before redistributing images.
 
+## Dataset
+
+- [Download the dataset from Google Drive](https://drive.google.com/drive/folders/1ZJdbuqToqH6Hdu16LDSunmS4hy8b4U8-?usp=sharing)
+- [Original dataset on Kaggle](https://www.kaggle.com/datasets/mostafaabla/garbage-classification)
+
+Extract the images so that `data/raw/` contains one folder per class, or set `GARBAGE_DATA_DIR` to the extracted dataset directory.
+
 ## Features
 
 - Image validation and removal of exact duplicates and conflicting labels using MD5.
